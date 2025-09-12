@@ -7,3 +7,4 @@
 - **IEEE 830**: [link](https://docs.google.com/document/d/1kHdXl2Y0Eqlvv5B8XpJsLjR8eAOHZLxWkQhniotFMfM/edit?tab=t.0#heading=h.oar7n5dkoh0j)
 - **DER**: [link](https://drive.google.com/file/d/1G9_PXSnmSp1Fzmh_tEAC8-9tBXnscFzB/view?usp=sharing)
 - **Diagrama de Clases**: [link](https://drive.google.com/file/d/1JgURMNhXqwe_vL31CZS8l4jvH5IANtRR/view)
+- **Wireframes y sistema visual (Figma)**: [link](https://www.figma.com/design/0ZLLuREV78VOTS5nJpXYZQ/ROOMSYDEVS?node-id=0-1&t=HJUNDjAJ6g9p3qTx-1)
