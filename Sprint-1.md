@@ -1,0 +1,55 @@
+# Sprint 1
+2 al 16 de septiembre de 2025
+
+## Sprint Planning
+
+## Sprint Planning
+- **Horario:** 17:00 a 18:00 
+- ** Día:** Martes 9/9
+- **Duración:** 1 hora 
+- **Formato:** virtual por Meet.
+
+### Participantes
+- Aguirre, Griselda Leonor  
+- Alonzo, Maria Agustina  
+- Bentivoglio, Ignacio Martín *(Scrum Master)*  
+- Lorenzati, María Florencia  
+- Martinez, Desiree Sofia  
+
+### Resumen de la reunión
+## Actividades realizadas
+
+### 1. Revisión de la consigna:
+- Se analizaron los entregables del Sprint 1, aclarando dudas sobre estructura del sitio, modularización y persistencia de datos.
+
+### 2. División de tareas:
+- Frontend: Sofía, Agustina, Florencia.
+- Backend: Griselda, Ignacio.
+Se determinó utilizar el repositorio FullStack para todas las entregas en adeltante.
+
+
+## Sprint Backlog
+### Tareas Sprint 1
+- 
+-
+-
+### Daily Scrum - María Florencia Lorenati
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 2 sep |   |   |   |
+| 3 sep |   |   |   |
+| 4 sep |   |   |   |
+| 5 sep |   | Acordamos reunión el día 9 de sep a las 17 |   |
+| 6 sep |   |   |   |
+| 7 sep |   |   |   |
+| 8 sep |   |   |   |
+| 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1.  Se dividieron las tareas: Gri y Nacho backend- Sofi, Agus y Flor frontend.  Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. Comenzamos un wireframe básico en figma. Consideramos hacer el home, galería de hospedaje y formulario. | no |
+| 10 sep | tuvimos reunión | Avancé con el diseño del wireframe para el sitio | no |
+| 11 sep | avance con el wireram | Avancé con el diseño del wireframe y diseño: paletas y tipografía. Pedí feedback por grupo wp y mis compañeros me ayudaron. Comencé con el desarrollo de la barra de navegación | no |
+| 12 sep | avance con wireframe + programé | retoques y diseño final para home, galeria, formulario hospedajes y descripcion de hospedajes en figma. Añadí el Icono del sitio. Comencé con maquetado de galeria | no |
+| 13 sep | estuve proramando | segui con algo de programacion web. | no |
+| 14 sep | estuve proramando | terminé con la maquetacion que se me asigno, cree la rama feature/front y subi mis avances. | no |
+| 15 sep | estuve proramando | edicion de iee830 + plantillas de historias de usuario + wiki y kanban | no |
+| 16 sep | estuve finalizando documentación y revisando tareas de compañeros para colaborar | no |
+
+
