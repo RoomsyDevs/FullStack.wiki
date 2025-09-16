@@ -68,7 +68,7 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 10 sep | Participé en la propuesta de ideas para el wireframe en Figma para colaborar con el equipo | Seguir con documentación de BD | no |
 | 11 sep ||  | no |
 | 12 sep | Revisé el DER inicial y Diagrama de Clases y comencé a diseñar las tablas en MySQL | Avanzar con el script SQL básico | phpMyAdmin no carga o error de conexión, lo resolví con sudo /opt/lampp/lampp startmysql y recargar|
-| 13 sep | Corregí el script inicial de la base de datos (usuarios, hospedajes, ubicaciones, categorías,etc) | Probar el script en phpMyAdmin y hacer ajustes | si |
+| 13 sep | Corregí el script inicial de la base de datos (usuarios, hospedajes, ubicaciones, categorías,etc) | Probar el script en phpMyAdmin y hacer ajustes | no |
 | 14 sep |  | Probé el script en phpMyAdmin, corregí errores de sintaxis y normalicé los datos  | no |
 | 15 sep | Subí el archivo del script SQL a GitHub (rama feature/back). |Empecé con las historias de usuario  | no |
 | 16 sep | Seguir ajustando el diagrama de clases |Continuar con historias de usuario y revisión de wiki  | no |
