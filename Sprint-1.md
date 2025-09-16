@@ -74,3 +74,25 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 16 sep | Seguir ajustando el diagrama de clases |Continuar con historias de usuario y revisión de wiki  | no |
 
 
+
+### Daily Scrum - Sofia Desiree Martinez
+
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 2 sep |  | – | no |
+| 3 sep |  | – | no |
+| 4 sep |  | – | no |
+| 5 sep |  |  | no |
+| 6 sep |  |  | no |
+| 7 sep |  | Revisión antes de la reunión | no |
+| 8 sep |  | – | no |
+| 9 sep |  |Reunión por meet: Se debatió el alcance del sprint 1.  Se dividieron las tareas: Gri y Nacho backend- Sofi, Agus y Flor frontend.  Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”.  | no |
+| 10 sep | | Repasar contendido fullstack para la estructura de la pagina | no |
+| 11 sep | | Revisar en figma el modelo elegido para el sprint 1 | no |
+| 12 sep | | Programe la estructura html de la pagina publicar hospedaje| no |
+| 13 sep |  | Aporte parte del codigo css para darle estilo a la pagina  | no |
+| 14 sep |  |   | no |
+| 15 sep | |programar ultimos retoques al diseño de la pagina botones css y img, probar el sitio web  | no |
+| 16 sep | |Subir contribucion (rama feature/front) y cambios al Github  | no |
+
+
