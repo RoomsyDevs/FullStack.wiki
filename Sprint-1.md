@@ -53,3 +53,24 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 16 sep | estuve finalizando documentación y revisando tareas de compañeros para colaborar | no |
 
 
+### Daily Scrum - Griselda Leonor Aguirre
+
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 2 sep |  | – | no |
+| 3 sep |  | – | no |
+| 4 sep |  | – | no |
+| 5 sep |  |  | no |
+| 6 sep |  |  | no |
+| 7 sep |  | Revisión antes de la reunión | no |
+| 8 sep |  | – | no |
+| 9 sep | |Reunión por meet: se debatió el alcance del sprint 1. Se dividieron las tareas: Gri y Nacho backend; Sofi, Agus y Flor frontend. Se decidió migrar el contenido al repositorio integrador “RoomsyDevs”  | no |
+| 10 sep | Avancé en un wireframe en Figma para colaborar con el equipo | Seguir con documentación de BD | no |
+| 11 sep ||  | no |
+| 12 sep | Revisé el DER inicial y Diagrama de Clases y comencé a diseñar las tablas en MySQL | Avanzar con el script SQL básico | si |
+| 13 sep | Corregí el script inicial de la base de datos (usuarios, hospedajes, ubicaciones, categorías,etc) | Probar el script en phpMyAdmin y hacer ajustes | si |
+| 14 sep | Probé el script en phpMyAdmin, corregí errores de sintaxis y normalicé los datos |   | no |
+| 15 sep | Subí el archivo del script SQL a GitHub (rama feature/back). |Empecé con las historias de usuario  | no |
+| 16 sep | Seguir ajustando el diagrama de clases |Continuar con historias de usuario y revisión de wiki  | no |
+
+
