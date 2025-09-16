@@ -95,4 +95,23 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 15 sep | |programar ultimos retoques al diseño de la pagina botones css y img, probar el sitio web  | no |
 | 16 sep | |Subir contribucion (rama feature/front) y cambios al Github  | no |
 
+### Daily Scrum - Agustina Alonzo
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 2 sep |   |   |   |
+| 3 sep |   |   |   |
+| 4 sep |   |   |   |
+| 5 sep |   | Acordamos reunión el día 9 de sep a las 17 |   |
+| 6 sep |   |   |   |
+| 7 sep |   |   |   |
+| 8 sep |   |   |   |
+| 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1.  Se dividieron las tareas: Gri y Nacho backend- Sofi, Agus y Flor frontend.  Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. Comenzamos un wireframe básico en figma. Consideramos hacer el home, galería de hospedaje y formulario. | no |
+| 10 sep | tuvimos reunión | | no |
+| 11 sep | | | no |
+| 12 sep | | Vi que podiamos agregar y/o modificar del wireframe | no |
+| 13 sep | Vi el wireframe | Comence a ver las distintas funciones que podiamos usar de bootstrap| no |
+| 14 sep | Comence a programar el html| Continue programando, comence a darle forma al home page | no |
+| 15 sep | Programe el html y comence css| Termine el html y el css | no |
+| 16 sep | Programe| Reunion con compañeros, wiki y kanban. Revision del codigo | no |
+
 
