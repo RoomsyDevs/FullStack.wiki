@@ -141,10 +141,10 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 7 sep |   |   |   |
 | 8 sep |   |   |   |
 | 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1. Se dividieron las tareas: Griselda e Ignacio trabajan en el backend- Sofi, Agus y Flor frontend. Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. |   |
-| 10 sep |  |   |   |
-| 11 sep |  |   |   |
-| 12 sep |  |   |   |
-| 13 sep |  |   |   |
-| 14 sep |  |   |   |
-| 15 sep |  |   |   |
-| 16 sep |  |   |   |
+| 10 sep |  |   | Modularicé el código de python en clases y módulos |
+| 11 sep |  |   | Di feedback para el diseño del wireframe |
+| 12 sep |  |   | Modularización de código python en de 3 menús, visibles por roles. |
+| 13 sep |  | Revisión y actualización del DER |   |
+| 14 sep |  | Creación de rama feature/back  |  |
+| 15 sep |  | Modifique el REAME del otro repositorio como aviso de que ya no se usaba más el anterior repositorio. Primer commit con el codigo base de python | Subí una versión antigua, pero cuando estaba haciendo la conexión con la base de datos me di cuenta, por eso el cambio es tan grande |
+| 16 sep |  | Tuvimos reunion de 17:00 a 18:00, realizamos feedback al diagrama de clases, estuve finalizando con la conexión de mysql y python, realicé pulls requests y merges tanto de ramas propias como de mis compañeros. Cerré el sprint con revisión de avances y próximos pasos para el código backend |   |
