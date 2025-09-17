@@ -130,4 +130,21 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 15 sep | Programe el html y comence css| Termine el html y el css | no |
 | 16 sep | Programe| Reunion con compañeros, wiki y kanban. Revision del codigo | no |
 
-
+### Daily Scrum - Ignacio Martín Benvigolio
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 2 sep |   |   |   |
+| 3 sep |   |   |   |
+| 4 sep |   |   |   |
+| 5 sep |   | Acordamos reunión el día 9 de sep a las 17 |   |
+| 6 sep |   |   |   |
+| 7 sep |   |   |   |
+| 8 sep |   |   |   |
+| 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1. Se dividieron las tareas: Griselda e Ignacio trabajan en el backend- Sofi, Agus y Flor frontend. Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. |   |
+| 10 sep |  |   |   |
+| 11 sep |  |   |   |
+| 12 sep |  |   |   |
+| 13 sep |  |   |   |
+| 14 sep |  |   |   |
+| 15 sep |  |   |   |
+| 16 sep |  |   |   |
