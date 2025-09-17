@@ -30,9 +30,25 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 
 ## Sprint Backlog
 ### Tareas Sprint 1
-- 
--
--
+- Mantener actualizado el documento IEEE 830 con los cambios recientes y nuevas tareas  
+- Redactar y subir las historias de usuario iniciales del MVP  
+- Diseñar en Figma las vistas de Home, Galería, Contacto y Descripción  
+- Maquetar las vistas con HTML, CSS y Bootstrap, asegurando responsividad  
+- Reutilizar y adaptar el backend del cuatrimestre anterior  
+- Implementar registro e inicio de sesión con conexión a MySQL  
+- Diferenciar roles de usuario estándar y administrador  
+- Modularizar el backend en clases y módulos en Python  
+- Diseñar la base de datos lógica y física  
+- Subir al repositorio el script .sql con la persistencia de datos  
+- Editar el DER (Diagrama Entidad-Relación) con los nuevos requerimientos  
+- Actualizar el diagrama de clases, asegurando coherencia con el backend  
+- Subir avances del proyecto al repositorio  
+- Crear ramas por tarea desde develop (feature/front, feature/back, feature/docs)  
+- Subir documentación actualizada en cada rama correspondiente  
+- Actualizar la Wiki del proyecto con información técnica y organizativa  
+- Crear issues por tarea y asignarlas en el tablero Kanban  
+- Registrar el avance del Sprint en el tablero colaborativo
+
 ### Daily Scrum - María Florencia Lorenati
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
@@ -47,10 +63,10 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 10 sep | tuvimos reunión | Avancé con el diseño del wireframe para el sitio | no |
 | 11 sep | avance con el wireram | Avancé con el diseño del wireframe y diseño: paletas y tipografía. Pedí feedback por grupo wp y mis compañeros me ayudaron. Comencé con el desarrollo de la barra de navegación | no |
 | 12 sep | avance con wireframe + programé | retoques y diseño final para home, galeria, formulario hospedajes y descripcion de hospedajes en figma. Añadí el Icono del sitio. Comencé con maquetado de galeria | no |
-| 13 sep | estuve proramando | segui con algo de programacion web. | no |
+| 13 sep | estuve proramando | seguí con algo de programacion web. | no |
 | 14 sep | estuve proramando | terminé con la maquetacion que se me asigno, cree la rama feature/front y subi mis avances. | no |
 | 15 sep | estuve proramando | edicion de iee830 + plantillas de historias de usuario + wiki y kanban | no |
-| 16 sep | estuve finalizando documentación y revisando tareas de compañeros para colaborar | no |
+| 16 sep | tuvimos reunión de 17:00 a 18:00 le dimos feedback al diagrama hecho por Gri. En el día estuve finalizando documentación (ieee830, kanban, historias, wiki, etc) y revisando tareas de compañeros para colaborar. Hice algunos pulls y merges de ramas propias y de mis compañrs para integrar avances al repo | no |
 
 
 ### Daily Scrum - Griselda Leonor Aguirre
