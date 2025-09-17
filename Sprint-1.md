@@ -136,15 +136,15 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 2 sep |   |   |   |
 | 3 sep |   |   |   |
 | 4 sep |   |   |   |
-| 5 sep |   | Acordamos reunión el día 9 de sep a las 17 |   |
+| 5 sep |   | Acordamos reunión el día 9 de septiembre a las 17, para revisión de sprint y división de tareas. |   |
 | 6 sep |   |   |   |
 | 7 sep |   |   |   |
 | 8 sep |   |   |   |
-| 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1. Se dividieron las tareas: Griselda e Ignacio trabajan en el backend- Sofi, Agus y Flor frontend. Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. |   |
-| 10 sep |  |   | Modularicé el código de python en clases y módulos |
+| 9 sep |   | Reunión por meet: Se debatió el alcance del sprint 1. Se dividieron las tareas: Griselda e Ignacio trabajan en el backend - Sofia, Agustina y Florencia frontend. Se decidió migrar el contenido del repositorio fullstack al de proyecto integrador “Roomsydevs”. |   |
+| 10 sep |  | Modularicé el código de python en clases y módulos (main, auth, usuarios) |  |
 | 11 sep |  |   | Di feedback para el diseño del wireframe |
-| 12 sep |  |   | Modularización de código python en de 3 menús, visibles por roles. |
+| 12 sep |  |   | Modularización de código python en 3 menús, con opciones visibles por roles (admin, anfitrion, turista). |
 | 13 sep |  | Revisión y actualización del DER |   |
 | 14 sep |  | Creación de rama feature/back  |  |
-| 15 sep |  | Modifique el REAME del otro repositorio como aviso de que ya no se usaba más el anterior repositorio. Primer commit con el codigo base de python | Subí una versión antigua, pero cuando estaba haciendo la conexión con la base de datos me di cuenta, por eso el cambio es tan grande |
+| 15 sep |  | Modifique el README del otro repositorio como aviso de que ya no se usaba más el anterior repositorio. Primer commit con el codigo base de python | Subí una versión antigua, pero cuando estaba haciendo la conexión con la base de datos me di cuenta, por eso el cambio es tan grande |
 | 16 sep |  | Tuvimos reunion de 17:00 a 18:00, realizamos feedback al diagrama de clases, estuve finalizando con la conexión de mysql y python, realicé pulls requests y merges tanto de ramas propias como de mis compañeros. Cerré el sprint con revisión de avances y próximos pasos para el código backend |   |
