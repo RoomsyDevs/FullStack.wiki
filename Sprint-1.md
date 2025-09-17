@@ -66,7 +66,7 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 13 sep | estuve proramando | seguí con algo de programacion web. | no |
 | 14 sep | estuve proramando | terminé con la maquetacion que se me asigno, cree la rama feature/front y subi mis avances. | no |
 | 15 sep | estuve proramando | edicion de iee830 + plantillas de historias de usuario + wiki y kanban | no |
-| 16 sep | tuvimos reunión de 17:00 a 18:00 le dimos feedback al diagrama hecho por Gri. En el día estuve finalizando documentación (ieee830, kanban, historias, wiki, etc) y revisando tareas de compañeros para colaborar. Hice algunos pulls y merges de ramas propias y de mis compañrs para integrar avances al repo | no |
+| 16 sep | - | tuvimos reunión de 17:00 a 18:00 le dimos feedback al diagrama hecho por Gri. En el día estuve finalizando documentación (ieee830, kanban, historias, wiki, etc) y revisando tareas de compañeros para colaborar. Hice algunos pulls y merges de ramas propias y de mis compañrs para integrar avances al repo | no |
 
 
 ### Daily Scrum - Griselda Leonor Aguirre
