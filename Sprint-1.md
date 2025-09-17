@@ -87,7 +87,7 @@ Se determinó utilizar el repositorio FullStack para todas las entregas en adelt
 | 13 sep | Corregí el script inicial de la base de datos (usuarios, hospedajes, ubicaciones, categorías,etc) | Probar el script en phpMyAdmin y hacer ajustes | no |
 | 14 sep |  | Probé el script en phpMyAdmin, corregí errores de sintaxis y normalicé los datos  | no |
 | 15 sep | Subí el archivo del script SQL a GitHub (rama feature/back). |Empecé con las historias de usuario  | no |
-| 16 sep | Seguir ajustando el diagrama de clases |Continuar con historias de usuario y revisión de wiki  | no |
+| 16 sep | Seguir ajustando el diagrama de clases |Actualicé diagrama de clases. Subí al repositorio DER, Diagrama de clases y documento IEEE 830. Elimine y actualicé script del repositorio.  | no |
 
 
 
