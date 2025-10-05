@@ -48,7 +48,11 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 
 ### Backend – Griselda e Ignacio
 - Modelo de caso de uso por módulo
-- 
+- Restricción en creación de usuarios "admin" (Para que solo otro usuario admin pueda crear a otro usuario admin - Ya rol "admin" no disponible en registro de cuenta)
+- Registro de hospedajes con ubicación (Agregar inputs para ciudad y provincia, crear función *"validar_ubicacion"*)
+- Crear función *"hospedaje_disponible()"* (Para cambiar estado de hospedaje a "disponible/no disponible")
+- Cambiar lógica de eliminación (Ya no usaremos más eliminación "lógica", ahora se implementa "eliminación física" - *hospedajes propios, cuenta propia, eliminación de cuenta no admin* (Solo un admin puede eliminar otras cuentas, que no sean admin)
+- Seguridad en inicio de sesión (Ahora habrá contador de intentos fallidos al poner la contraseña, *solo 3 intentos*)
 
 ---
 
@@ -72,13 +76,13 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 12/10     |                    |                      |
 | 13/10     |                    |                      |
 
-## Registro de Dailys – Integrante
+## Registro de Dailys – Ignacio Martín Bentivoglio
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
 |-----------|-------------------------------------------------------------------------------------|------------------------|
 | 01/10     |                                                                                     |                        |
 | 02/10     |                                                                                     |                        |
-| 03/10     |                                                                                     |                        |
-| 04/10     |                                                                                     |                        |
+| 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos | Ninguno |
+| 04/10     | Revisión y reorganización de historias del Sprint 1. Creación de nuevas historias para el Sprint 2: US10, US11, US12, US13, US14, US15 con sus respectivas tareas | Ninguno |
 | 05/10     |                                                                                     |                        |
 | 06/10     |                                                                                     |                        |
 | 07/10     |                                                                                     |                        |
