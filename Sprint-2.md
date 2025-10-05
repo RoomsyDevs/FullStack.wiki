@@ -23,14 +23,13 @@
 
 ---
 
-## 2. Revisión de documentación
+### Revisión de documentación
 - En la reunión de planning se planteó modificar las historias de usuario en base a lo propuesto por los docentes y al feedback recibido. Se comenzó a dividir las tareas específicas por historia con criterio, para mejorar la planificación y la vinculación con GitHub. Además, se deben renombrar las issues anteriores para que correspondan con las historias, tareas y milestones. 
 - Documento IEEE 830, README y Wiki se verificará que refleje correctamente los avances del equipo.
 
 ---
 
-
-## 3. Backlog del Sprint 2
+### Backlog del Sprint 2
 
 Las tareas están organizadas por área y vinculadas a historias de usuario en proceso de revisión.
 
@@ -50,3 +49,107 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 ### Backend – Griselda e Ignacio
 - Modelo de caso de uso por módulo
 - 
+
+---
+
+### Mantenimiento pre-Sprint
+- 30/09 – Eliminación de ramas innecesarias en GitHub: Griselda Aguirre, Ignacio Bentivoglio, Florencia Lorenzati
+
+## Registro de Dailys - María Florencia Lorenzati 
+| Día       | Actividad | Impedimento/novedad |
+|-----------|--------------------|----------------------|
+| 01/10     |                    |                      |
+| 02/10     |                    |                      |
+| 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos | No |
+| 04/10     | Revisión y reorganización de historias del Sprint 1. Creación de nuevas historias para el Sprint 2: US08, US09, US16, US17, US18 con sus respectivas tareas | No |
+| 05/10     |                    |                      |
+| 06/10     |                    |                      |
+| 07/10     |                    |                      |
+| 08/10     |                    |                      |
+| 09/10     |                    |                      |
+| 10/10     |                    |                      |
+| 11/10     |                    |                      |
+| 12/10     |                    |                      |
+| 13/10     |                    |                      |
+
+## Registro de Dailys – Integrante
+| Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
+|-----------|-------------------------------------------------------------------------------------|------------------------|
+| 01/10     |                                                                                     |                        |
+| 02/10     |                                                                                     |                        |
+| 03/10     |                                                                                     |                        |
+| 04/10     |                                                                                     |                        |
+| 05/10     |                                                                                     |                        |
+| 06/10     |                                                                                     |                        |
+| 07/10     |                                                                                     |                        |
+| 08/10     |                                                                                     |                        |
+| 09/10     |                                                                                     |                        |
+| 10/10     |                                                                                     |                        |
+| 11/10     |                                                                                     |                        |
+| 12/10     |                                                                                     |                        |
+| 13/10     |                                                                                     |                        |
+
+
+## Registro de Dailys – Integrante
+| Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
+|-----------|-------------------------------------------------------------------------------------|------------------------|
+| 01/10     |                                                                                     |                        |
+| 02/10     |                                                                                     |                        |
+| 03/10     |                                                                                     |                        |
+| 04/10     |                                                                                     |                        |
+| 05/10     |                                                                                     |                        |
+| 06/10     |                                                                                     |                        |
+| 07/10     |                                                                                     |                        |
+| 08/10     |                                                                                     |                        |
+| 09/10     |                                                                                     |                        |
+| 10/10     |                                                                                     |                        |
+| 11/10     |                                                                                     |                        |
+| 12/10     |                                                                                     |                        |
+| 13/10     |                                                                                     |                        |
+
+
+## Registro de Dailys – Integrante
+| Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
+|-----------|-------------------------------------------------------------------------------------|------------------------|
+| 01/10     |                                                                                     |                        |
+| 02/10     |                                                                                     |                        |
+| 03/10     |                                                                                     |                        |
+| 04/10     |                                                                                     |                        |
+| 05/10     |                                                                                     |                        |
+| 06/10     |                                                                                     |                        |
+| 07/10     |                                                                                     |                        |
+| 08/10     |                                                                                     |                        |
+| 09/10     |                                                                                     |                        |
+| 10/10     |                                                                                     |                        |
+| 11/10     |                                                                                     |                        |
+| 12/10     |                                                                                     |                        |
+| 13/10     |                                                                                     |                        |
+
+
+## Registro de Dailys – Integrante
+| Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
+|-----------|-------------------------------------------------------------------------------------|------------------------|
+| 01/10     |                                                                                     |                        |
+| 02/10     |                                                                                     |                        |
+| 03/10     |                                                                                     |                        |
+| 04/10     |                                                                                     |                        |
+| 05/10     |                                                                                     |                        |
+| 06/10     |                                                                                     |                        |
+| 07/10     |                                                                                     |                        |
+| 08/10     |                                                                                     |                        |
+| 09/10     |                                                                                     |                        |
+| 10/10     |                                                                                     |                        |
+| 11/10     |                                                                                     |                        |
+| 12/10     |                                                                                     |                        |
+| 13/10     |                                                                                     |                        |
+
+## Review – Demo funcional
+
+## Retrospective – Sprint 2
+**Lo que funcionó bien:**
+
+**Lo que se puede mejorar:**
+
+**Compromisos para el próximo sprint:**
+
+## Novedades del equipo
