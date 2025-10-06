@@ -67,7 +67,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos | No |
 | 04/10     | Revisión y reorganización de historias del Sprint 1. Creación de nuevas historias para el Sprint 2. | No |
 | 05/10     | Se ajustaron nuevamente historias de usuario personales. Se ajustaron y renombraron issues de Sprint 1. Se agregaron y asignaron nuevas issues para Sprint 2. Se modificó documento IEEE830 (Historias de Usuario, Requisitos funcionales, no funcionales y futuros. Se añadó sprintbacklog) | No |
-| 06/10     |                    |                      |
+| 06/10     | Creación de rama feature/front. Issues: TK-75, TK-35-FIX, TK-36-FIX | No |
 | 07/10     |                    |                      |
 | 08/10     |                    |                      |
 | 09/10     |                    |                      |
