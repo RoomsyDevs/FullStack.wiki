@@ -83,8 +83,8 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 02/10     |                                                                                     |                        |
 | 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos | Ninguno |
 | 04/10     | Revisión y reorganización de historias del Sprint 1. Creación de nuevas historias para el Sprint 2: US10, US11, US12, US13, US14, US15 con sus respectivas tareas | Ninguno |
-| 05/10     |                                                                                     |                        |
-| 06/10     |                                                                                     |                        |
+| 05/10     | Revisión y modificación de historias de usuario e issues del sprint 1, agregando las issues, asignándolas y las historias de usuario para el sprint 2. Actualización de documento IEEE-380 (Historias de Usuario, Requisitos funcionales, no funcionales y futuros). Creación de rama develop y feature/back. Resolución de US-07 'Como administrador, quiero ser el único que pueda crear cuentas admin, para evitar accesos no autorizados.' (TK52, TK53, TK54). | Ninguno |
+| 06/10     | Resolución de US-09 'Como usuario anfitrión, quiero poder eliminar o poner como "no disponible" mis hospedajes registrados y que estos no aparezcan más en los listados públicos, para evitar consumo innecesario de recursos.' (TK57, TK58, TK59), prueba de código backend, implementación de mejoras | Ninguno |
 | 07/10     |                                                                                     |                        |
 | 08/10     |                                                                                     |                        |
 | 09/10     |                                                                                     |                        |
