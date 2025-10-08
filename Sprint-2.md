@@ -68,7 +68,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 04/10     | Revisión y reorganización de historias del Sprint 1. Creación de nuevas historias para el Sprint 2. | No |
 | 05/10     | Se ajustaron nuevamente historias de usuario personales. Se ajustaron y renombraron issues de Sprint 1. Se agregaron y asignaron nuevas issues para Sprint 2. Se modificó documento IEEE830 (Historias de Usuario, Requisitos funcionales, no funcionales y futuros. Se añadó sprintbacklog) | No |
 | 06/10     | Creación de rama feature/front. Issues: TK-75, TK-35-FIX, TK-36-FIX. Homogeneización del pie de página en todas las vistas, actualización de banners hero en galería y publicar hospedaje, unificación de estilos de botones/tipografías + limpieza de clases y variables no utilizadas. Traslado del index.html a la carpeta raíz del frontend. Se realizaron pruebas de despliegue en Netlify desde la rama feature/front, con el objetivo de verificar que el sitio estático se publique correctamente y habilitar el testeo para el equipo, como paso previo a la futura comprobación y despliegue desde la rama main. | Deploy funciona correctamente. No se registró impedimentos |
-| 07/10     |                    |                      |
+| 07/10     | #TK-46 Diseño visual del formulario de login | No |
 | 08/10     |                    |                      |
 | 09/10     |                    |                      |
 | 10/10     |                    |                      |
