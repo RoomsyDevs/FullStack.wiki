@@ -101,12 +101,35 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 02/10     |                                                                                     |                        |
 | 03/10     |Reunión de Sprint Planning: definición de tareas, responsables y objetivos                                                                  | No
 | 04/10     |                                                                                     |                        |
-| 05/10     |                                                                                     |                        |
-| 06/10     |                                                                                     |                        |
-| 07/10     |                                                                                     |                        |
-| 08/10     |                                                                                     |                        |
-| 09/10     |                                                                                     |                        |
-| 10/10     |                                                                                     |                        |
+| 05/10     |- Revisión y análisis del DER.
+- Revisión del Diagrama de Clases.
+- Identificación de entidades clave.
+- Definición de relaciones entre entidades.
+                                                                                   |     No                   |
+| 06/10     |Desarrollo de las siguientes **User Stories**:
+  - **US08:** Registro de hospedajes con ciudad y provincia.                                                                                    |                        | No
+| 07/10     | Desarrollo de las siguientes *User Stories*:
+    - *US10:* Eliminación física de usuarios (rol administrador).  
+  - *US11:* Eliminación de cuenta propia del usuario.   
+                                                                                    |    No                    |
+| 08/10     |Desarrollo de las siguientes *User Stories*:
+- *US12:* Inicio de sesión con control de intentos (máximo 3).  
+- Implementación y prueba de las clases:
+  - *Usuario* → Métodos eliminar_usuario() y eliminar_cuenta().  
+  - *Auth* → Método iniciar_sesion() con validación de contraseña y bloqueo tras 3 intentos.                                                                                    |                        | NO
+| 09/10     | Actualización y sincronización de la rama feature/back.  
+- Reemplazo y subida de archivos actualizados dentro de la carpeta back/:
+  - usuario.py
+  - hospedaje.py
+  - auth.py
+- Commits individuales por archivo con mensajes trazables y descriptivos.                                                                                    |                        |Confusión inicial por la existencia previa de la rama `feature/back`.
+| 10/10     |    Redacción de casos de uso para el actor **Turista**.
+- Redacción de casos de uso para el actor **Anfitrión**.
+- Redacción de casos de uso para el actor **Administrador**.
+- Inclusión de relaciones `<<include>>` y `<<extend>>` entre casos de uso.
+- Generación de documento **Word** con todos los casos de uso detallados.
+ Generación de diagrama de casos de uso en formato **Draw.io**.
+- Organización de actores y funcionalidades por módulo.                                                                                |                        | No
 | 11/10     |                                                                                     |                        |
 | 12/10     |                                                                                     |                        |
 | 13/10     |                                                                                     |                        |
