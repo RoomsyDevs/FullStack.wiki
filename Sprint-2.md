@@ -104,12 +104,12 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 02/10     |                                                                                     |                        |
 | 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos                                                                                     |     Ninguna                   |
 | 04/10     |                                                                                     |                        |
-| 05/10     |                                                                                     |                        |
-| 06/10     |                                                                                     |                        |
-| 07/10     |                                                                                     |                        |
-| 08/10     |                                                                                     |                        |
-| 09/10     |                                                                                     |                        |
-| 10/10     |                                                                                     |                        |
+| 05/10     | Revisión  y anáisis del DER, Diagrama de clases e identificación de entidades claves.                                                                                    | No                       |
+| 06/10     |Desarrollo de US08: registro de hospedajes con ciudad y provincia.                                                                                     |       No                 |
+| 07/10     | Desarrollo de US 10 Y US11 (Elimiación física de usuario(rol administrador y eliminación de cuenta propia del usuario)                                                                                    |      No                  |
+| 08/10     | Desarrollo de US12 (Inicio de sesión con control de intentos (máximo 3).                                                                                    |         No               |
+| 09/10     |Actualización de la rama feature/back. Remplazo y subida de archivos actualizados. Commits individuales por archivos con mensajes descriptivos.                                                                                     |No                       |
+| 10/10     |Redacción de casos de usos para el actor turista, anfitrión y administrador. Inclusión de relaciones <<include>> y <<extend>> entre casos de uso. Generación de documento con casos de uso. Generación de diagrama de casos de uso en formato Draw.io                                                                                      |   No                     |
 | 11/10     |                                                                                     |                        |
 | 12/10     |                                                                                     |                        |
 | 13/10     |                                                                                     |                        |
