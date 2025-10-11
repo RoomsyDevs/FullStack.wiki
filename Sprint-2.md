@@ -99,7 +99,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 |-----------|-------------------------------------------------------------------------------------|------------------------|
 | 01/10     |                                                                                     |                        |
 | 02/10     |                                                                                     |                        |
-| 03/10     |   Reunión de Sprint Planning: definición de tareas, responsables y objetivos             No                                                                      |                        |
+| 03/10     |Reunión de Sprint Planning: definición de tareas, responsables y objetivos                                                                  | No
 | 04/10     |                                                                                     |                        |
 | 05/10     |                                                                                     |                        |
 | 06/10     |                                                                                     |                        |
