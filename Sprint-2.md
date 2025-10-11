@@ -94,7 +94,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 13/10     |                                                                                     |                        |
 
 
-## Registro de Dailys – Aguirre Griselda
+## Registro de Dailys – Griselda Leonor Aguirre
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
 |-----------|-------------------------------------------------------------------------------------|------------------------|
 | 01/10     |                                                                                     |                        |
