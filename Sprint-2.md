@@ -94,15 +94,15 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 13/10     |                                                                                     |                        |
 
 
-                                                                                  |                        |
+                                                                                  
 
 
-## Registro de Dailys – Integrante
+## Registro de Dailys – Griselda Leonor Aguirre
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
 |-----------|-------------------------------------------------------------------------------------|------------------------|
 | 01/10     |                                                                                     |                        |
 | 02/10     |                                                                                     |                        |
-| 03/10     |                                                                                     |                        |
+| 03/10     | Reunión de Sprint Planning: definición de tareas, responsables y objetivos                                                                                     |     Ninguna                   |
 | 04/10     |                                                                                     |                        |
 | 05/10     |                                                                                     |                        |
 | 06/10     |                                                                                     |                        |
