@@ -111,7 +111,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 09/10     |Actualización de la rama feature/back. Remplazo y subida de archivos actualizados. Commits individuales por archivos con mensajes descriptivos.                                                                                     |No                       |
 | 10/10     |Redacción de casos de usos para el actor turista, anfitrión y administrador. Inclusión de relaciones <<include>> y <<extend>> entre casos de uso. Generación de documento con casos de uso. Generación de diagrama de casos de uso en formato Draw.io                                                                                      |   No                     |
 | 11/10     | Creación de la rama feature/docs para subir los diagramas y documentos actualizados del proyecto, DER,Diagrama de Clases. Se agrega los nuevos diagramas de casos de uso y documento con ejemplo de casos de uso. Continúo con revisión y actualización de la base de datos según los cambios del código realizado por mi compañero. Trabajando en la inserción de datos a la base de datos.                                                                                      |             No           |
-| 12/10     |                                                                                     |                        |
+| 12/10     | Actualización del script.sql de la base de datos RoomsyDevs. Creación del script de inserción e implementación del CRUD para la Base de Datos. |  No                      |
 | 13/10     |                                                                                     |                        |
 
 
