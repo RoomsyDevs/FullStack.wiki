@@ -135,6 +135,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 13/10     |                                                                                     |                        |
 
 ## Review – Demo funcional
+[roomsydevs.netlify.app](https://roomsydevs.netlify.app/)
 
 ## Retrospective – Sprint 2
 
