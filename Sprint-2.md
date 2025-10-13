@@ -182,6 +182,3 @@ Los conflictos técnicos se resolvieron y comunicarnos ayudó a mantener el segu
 - Seguir cumpliendo con los objetivos y plazos establecidos.
 - Promover buenas prácticas en Git y GitHub.
 - Consolidar el testing y la validación cruzada entre áreas.
-
-
-## Novedades del equipo
