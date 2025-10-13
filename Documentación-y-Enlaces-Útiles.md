@@ -1,6 +1,6 @@
-## Milestone actual **Sprints**
+## Enlaces útiles y Documentación de RoomsyDevs
+A continuación se listan los documentos clave, recursos técnicos y el sitio desplegado:
 
-## Enlaces útiles y Documentación
 ---
 
 | Documentos | Descripción |
