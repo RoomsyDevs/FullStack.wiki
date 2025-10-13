@@ -93,7 +93,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 10/10     | Finalización, de modularización, se cierran tareas #US-15 (TK76, TK77, TK78). |                        |
 | 11/10     | Se agrega historia de usuario y creación de issues #US-16 (TK80, TK81). Se finaliza tarea y cierre de issues #US-16 (TK80, TK81), aportando nuevas funcionalidades de visualización ubicación a la hora de mostrar los hospedajes (Método de clase que une dos tablas `Hospedajes` y `Ubicaciones`). Merge de `feature/back` a `develop` completado (revisado y aprobado por Florencia). Revisión y aprobación del merge de `feature/front` a `develop`, realizado por Florencia. | Ninguno |
 | 12/10     | Revisión y aprobación del merge de `feature/back` a `develop`, realizado por Griselda. | Ninguno |
-| 13/10     |                                                                                     |                        |
+| 13/10     | Testing con Lighthouse del sitio. Video Review | Ninguno |
 
 
                                                                                   
