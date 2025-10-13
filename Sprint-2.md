@@ -136,6 +136,12 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 
 ## Retrospective – Sprint 2
 **Lo que funcionó bien:**
+- Se mantuvo una actitud colaborativa y disposición para ayudar entre los integrantes.
+- Sé logro cumplir con los objetivos del Sprint dentro del tiempo planificado.
+- Se uso correctamente Git y GitHub para organizar los commits y ramas.
+- Los roles dentro del equipo quedaron bien definidos y cada integrante asumió sus responsabilidades.
+- Se resolvieron los conflictos o dudas técnicas de manera efectiva.
+- Las reuniones ayudaron a mantener el seguimiento del proyecto.
 
 **Lo que se puede mejorar:**
 
