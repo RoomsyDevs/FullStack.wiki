@@ -137,16 +137,9 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 ## Review – Demo funcional
 
 ## Retrospective – Sprint 2
-**Lo que funcionó bien:**
-- Se mantuvo una actitud colaborativa y disposición para ayudar entre los integrantes.
-- Sé logro cumplir con los objetivos del Sprint dentro del tiempo planificado.
-- Se uso correctamente Git y GitHub para organizar los commits y ramas.
-- Los roles dentro del equipo quedaron bien definidos y cada integrante asumió sus responsabilidades.
-- Se resolvieron los conflictos o dudas técnicas de manera efectiva.
-- Las reuniones ayudaron a mantener el seguimiento del proyecto.
 
-**Lo que se puede mejorar:**
+Durante este sprint, el equipo mantuvo una actitud colaborativa y una gran disposición para ayudarse mutuamente. Se logró cumplir con los objetivos planificados dentro del tiempo estimado. El uso de Git y GitHub fue correcto y permitió organizar los commits y las ramas de manera eficiente. Los roles dentro del equipo quedaron bien definidos y cada integrante asumió sus responsabilidades. Además, los conflictos y dudas técnicas se resolvieron de manera efectiva y las reuniones periódicas ayudaron a mantener el seguimiento del proyecto.
 
-**Compromisos para el próximo sprint:**
+Para los próximos sprints, el equipo se compromete a mantener y reforzar esta actitud colaborativa y el apoyo mutuo, seguir cumpliendo con los objetivos y plazos establecidos, y continuar utilizando Git y GitHub de manera organizada, promoviendo buenas prácticas en la gestión de versiones.
 
 ## Novedades del equipo
