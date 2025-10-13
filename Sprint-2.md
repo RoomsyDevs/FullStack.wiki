@@ -117,6 +117,24 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 13/10     |                                                                                     |                        |
 
 
+## Registro de Dailys – Sofia Desiree Martinez
+| Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
+|-----------|-------------------------------------------------------------------------------------|------------------------|
+| 01/10     |                                                                                     |                        |
+| 02/10     |                                                                                     |                        |
+| 03/10     |Reunion de Sprint Planning:definicion de tareas, responsables y objetivos                                                                                   |                        |
+| 04/10     | -                                                                                    |                        |
+| 05/10     | Editar perfil Github: foto y perfil profecional mas habilidades                                                                                      |                        |
+| 06/10     |                                                                                     |                        |
+| 07/10     | Revicion y repaso de IEEE-830 actualizada y product backlog                                                                                     |                        |
+| 08/10     |Revicion y modificacion product backlog y IEEE-830(US12, US13, US14)                                                                                    |                        |
+| 09/10     |Agregacion y modificacion coherente product backlog y IEEE-830(US12, US13, US14)                                                                                     |                        |
+| 10/10     |Actualizar parte readme (Funcionalidades Clave Adicionalesen) base al IEE-830 y documentacion de actividades en la wiki                                                                                  |                        |
+| 11/10     |Subir pdf IEEE-830 en la rama feature/docs  y eliminar pdf IEEE-830 antiguo                                                                                     |                        |
+| 12/10     |                                                                                     |                        |
+| 13/10     |                                                                                     |                        |
+
+
 ## Registro de Dailys – Integrante
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
 |-----------|-------------------------------------------------------------------------------------|------------------------|
@@ -133,6 +151,8 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 11/10     |                                                                                     |                        |
 | 12/10     |                                                                                     |                        |
 | 13/10     |                                                                                     |                        |
+
+
 
 ## Review – Demo funcional
 [roomsydevs.netlify.app](https://roomsydevs.netlify.app/)
