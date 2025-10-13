@@ -69,10 +69,10 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 05/10     | Se ajustaron nuevamente historias de usuario personales. Se ajustaron y renombraron issues de Sprint 1. Se agregaron y asignaron nuevas issues para Sprint 2. Se modificó documento IEEE830 (Historias de Usuario, Requisitos funcionales, no funcionales y futuros. Se añadó sprintbacklog) | No |
 | 06/10     | Creación de rama feature/front. Issues: TK-75, TK-35-FIX, TK-36-FIX. Homogeneización del pie de página en todas las vistas, actualización de banners hero en galería y publicar hospedaje, unificación de estilos de botones/tipografías + limpieza de clases y variables no utilizadas. Traslado del index.html a la carpeta raíz del frontend. Se realizaron pruebas de despliegue en Netlify desde la rama feature/front, con el objetivo de verificar que el sitio estático se publique correctamente y habilitar el testeo para el equipo, como paso previo a la futura comprobación y despliegue desde la rama main. | Deploy funciona correctamente. No se registró impedimentos |
 | 07/10     | #TK-46 Diseño visual del formulario de login | No |
-| 08/10     |                    |                      |
-| 09/10     |                    |                      |
-| 10/10     |                    |                      |
-| 11/10     |                    |                      |
+| 08/10     | Avances en la vista individual de hospedajes: estructura base | No |
+| 09/10     | Continuación de la vista individual | No |
+| 10/10     | Finalización de la vista individual de hospedajes. Implementación de inicio de sesión con validaciones y redirección a home. Integración de Formsubmit en formulario de publicación de hospedajes. Feedback y correcciones sobre los casos de uso realizados por mi compañera Griselda | En diseño se había pensado en un modal para el inicio y registro, se resolvió de otra manera |
+| 11/10     | Ajustes en el formulario del anfitrión para comprobaciones. Merge de `feature/front` a `develop` completado (revisado y aprobado por Ignacio). Revisión y aprobación del merge de `feature/back` a `develop`, realizado por Ignacio | Problemas con Formsubmit al incorporar campo de teléfono |
 | 12/10     |                    |                      |
 | 13/10     |                    |                      |
 
