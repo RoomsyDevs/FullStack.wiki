@@ -15,4 +15,4 @@ A continuación se listan los documentos clave, recursos técnicos y el sitio de
 | [Wireframes y sistema visual (Figma)](https://www.figma.com/design/0ZLLuREV78VOTS5nJpXYZQ/ROOMSYDEVS?node-id=0-1&t=HJUNDjAJ6g9p3qTx-1) | Prototipos visuales y diseño de interfaz en Figma. |
 | [Historias de Usuario](https://docs.google.com/spreadsheets/d/1jUvd7jQOf5gTMgyGGqMP6vb9-p8fczBO/edit?usp=sharing&ouid=102995282210908779473&rtpof=true&sd=true) | Documento de requisitos funcionales escritos desde la perspectiva del usuario. |
 | [Sitio RoomsyDevs desplegado en Netlify](https://roomsydevs.netlify.app/) | Versión actual del MVP publicada para testeo. |
-| [Validaciones de código y auditoría](https://roomsydevs.netlify.app/) | Evidencia de cumplimiento con estándares web (W3C HTML/CSS) y auditoría de rendimiento con Lighthouse. |
+| [Validaciones de código y auditoría](https://docs.google.com/document/d/1adGPRev82a6vJc37C5j-IVEzdheIYAfHJY_m2-01Sfw/edit?usp=sharing) | Evidencia de cumplimiento con estándares web (W3C HTML/CSS) y auditoría de rendimiento con Lighthouse. |
