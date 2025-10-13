@@ -76,7 +76,7 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 10/10     | Finalización de la vista individual de hospedajes. Implementación de inicio de sesión con validaciones y redirección a home. Integración de Formsubmit en formulario de publicación de hospedajes. Feedback y correcciones sobre los casos de uso realizados por mi compañera Griselda | En diseño se había pensado en un modal para el inicio y registro, se resolvió de otra manera |
 | 11/10     | Ajustes en el formulario del anfitrión para comprobaciones. Merge de `feature/front` a `develop` completado (revisado y aprobado por Ignacio). Revisión y aprobación del merge de `feature/back` a `develop`, realizado por Ignacio | Problemas con Formsubmit al incorporar campo de teléfono |
 | 12/10     | Revisión y aprobación del merge de feature/docs a develop, realizado por Gri. Edición de readme. Merge de `develop` a `main` completado (revisado y aprobado por Griselda). Deploy del proyecto RoomsyDevs en Netlify de carpeta front desde rama main | No |
-| 13/10     |                    |                      |
+| 13/10     | Testing con Lighthouse del sitio. Video Review | No |
 
 ## Registro de Dailys – Ignacio Martín Bentivoglio
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
