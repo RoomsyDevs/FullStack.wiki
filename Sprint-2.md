@@ -154,10 +154,10 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 
 
 
-## Sprint Review – Demo funcional
-[roomsydevs.netlify.app](https://roomsydevs.netlify.app/)
+## Sprint Review – Demo funcional: [roomsydevs.netlify.app](https://roomsydevs.netlify.app/)
 
-Enlace al Video Review: [Video](https://www.canva.com/design/DAG1sW9nets/YOVgK-of9G-KoIiSmPywiw/watch?utm_content=DAG1sW9nets&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h73bd98fa1e)
+### Enlace al Video Review: [Video](https://www.canva.com/design/DAG1sW9nets/YOVgK-of9G-KoIiSmPywiw/watch?utm_content=DAG1sW9nets&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h73bd98fa1e)
+
 ## Retrospective – Sprint 2
 
 Durante este sprint, el equipo mantuvo una actitud colaborativa y una gran disposición para ayudarse mutuamente. Se cumplieron los objetivos dentro del tiempo estimado y se logró avanzar con las funcionalidades clave del MVP. El uso de Git y GitHub fue correcto, con commits organizados, ramas bien gestionadas y merges revisados por pares. Los roles estuvieron claros y cada integrante asumió sus responsabilidades.
