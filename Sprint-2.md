@@ -53,6 +53,8 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 - Crear función *"hospedaje_disponible()"* (Para cambiar estado de hospedaje a "disponible/no disponible")
 - Cambiar lógica de eliminación (Ya no usaremos más eliminación "lógica", ahora se implementa "eliminación física" - *hospedajes propios, cuenta propia, eliminación de cuenta no admin* (Solo un admin puede eliminar otras cuentas, que no sean admin)
 - Seguridad en inicio de sesión (Ahora habrá contador de intentos fallidos al poner la contraseña, *solo 3 intentos*)
+- Se refactoriza el código para que cumpla con los estándares de `Modularización Orientada a Objetos`.
+- Gestión de hospedajes, ahora se permite visualización de ubicaciones (provincia y ciudad) a la hora de mostrar los hospedajes
 
 ---
 
