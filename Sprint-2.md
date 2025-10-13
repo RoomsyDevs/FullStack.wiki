@@ -138,8 +138,28 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 
 ## Retrospective – Sprint 2
 
-Durante este sprint, el equipo mantuvo una actitud colaborativa y una gran disposición para ayudarse mutuamente. Se logró cumplir con los objetivos planificados dentro del tiempo estimado. El uso de Git y GitHub fue correcto y permitió organizar los commits y las ramas de manera eficiente. Los roles dentro del equipo quedaron bien definidos y cada integrante asumió sus responsabilidades. Además, los conflictos y dudas técnicas se resolvieron de manera efectiva y las reuniones periódicas ayudaron a mantener el seguimiento del proyecto.
+Durante este sprint, el equipo mantuvo una actitud colaborativa y una gran disposición para ayudarse mutuamente. Se cumplieron los objetivos dentro del tiempo estimado y se logró avanzar con las funcionalidades clave del MVP. El uso de Git y GitHub fue correcto, con commits organizados, ramas bien gestionadas y merges revisados por pares. Los roles estuvieron claros y cada integrante asumió sus responsabilidades.
+Se completaron tareas importantes como el diseño visual y maquetado de las vistas principales (login, registro, hospedaje individual), validaciones en formularios, control de intentos de inicio de sesión, eliminación física de cuentas y visualización de ubicación en hospedajes. También se actualizaron todos los documentos técnicos: IEEE 830, README, Wiki, DER, diagrama de clases y casos de uso.
+Los conflictos técnicos se resolvieron y comunicarnos ayudó a mantener el seguimiento del proyecto. El deploy en Netlify funcionó correctamente y permitió testear el sitio en equipo.
 
-Para los próximos sprints, el equipo se compromete a mantener y reforzar esta actitud colaborativa y el apoyo mutuo, seguir cumpliendo con los objetivos y plazos establecidos, y continuar utilizando Git y GitHub de manera organizada, promoviendo buenas prácticas en la gestión de versiones.
+**Aprendizajes**
+
+- Modularizar desde el inicio facilita la integración de nuevas funciones.
+- Tener bien organizadas las historias y issues mejora la planificación.
+- Las validaciones claras mejoran la experiencia del usuario.
+- La documentación técnica requiere más tiempo del que parece.
+
+**Para mejorar**
+
+- Planificar mejor la división de  tareas para equilibrar la carga de trabajo entre los integrantes.
+- Reunión con más frecuencia para mantener un mejor seguimiento del proyecto.
+
+**Compromisos para el próximo sprint**
+
+- Mantener y reforzar la actitud colaborativa.
+- Seguir cumpliendo con los objetivos y plazos establecidos.
+- Promover buenas prácticas en Git y GitHub.
+- Consolidar el testing y la validación cruzada entre áreas.
+
 
 ## Novedades del equipo
