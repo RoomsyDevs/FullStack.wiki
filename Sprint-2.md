@@ -135,22 +135,22 @@ Las tareas están organizadas por área y vinculadas a historias de usuario en p
 | 13/10     |                                                                                     |                        |
 
 
-## Registro de Dailys – Integrante
+## Registro de Dailys – Agustina Alonzo
 | Día       | Actividad / Avance                                                                 | Impedimento / Novedad |
 |-----------|-------------------------------------------------------------------------------------|------------------------|
 | 01/10     |                                                                                     |                        |
 | 02/10     |                                                                                     |                        |
-| 03/10     |                                                                                     |                        |
+| 03/10     |  Reunión de Sprint Planning: definición de tareas, responsables y objetivos                                                                                
 | 04/10     |                                                                                     |                        |
-| 05/10     |                                                                                     |                        |
-| 06/10     |                                                                                     |                        |
+| 05/10     |  Se agregaron nuevas issues para el sprint 2                                        |                        |
+| 06/10     |  Diseño en Figma pagina registro                                                                                   |                        |
 | 07/10     |                                                                                     |                        |
-| 08/10     |                                                                                     |                        |
-| 09/10     |                                                                                     |                        |
-| 10/10     |                                                                                     |                        |
+| 08/10     |  Se agregaron datos a paginas individuales de hospedajes                                                                                 |                        |
+| 09/10     |  Se arreglo redireccion de botones de Home a paginas individuales                                                                                   |                        |
+| 10/10     |  Se creo pagina Registrarse con sus validaciones correspondientes. Se cerraron issues                                                                                   |                        |
 | 11/10     |                                                                                     |                        |
 | 12/10     |                                                                                     |                        |
-| 13/10     |                                                                                     |                        |
+| 13/10     |  Validador W3 HTML y CSS                                                                                   |                        |
 
 
 
